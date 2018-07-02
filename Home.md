@@ -1,1 +1,40 @@
-Welcome to the vts-browser-unity-plugin wiki!
+# VTS Browser Integration Plugin For Unity 3D
+
+## VTS Documentation
+
+Documentation for the whole VTS can be found at [read the docs](https://melown.readthedocs.io/).
+Documentation for the native browser libraries is at [its wiki](https://github.com/Melown/vts-browser-cpp/wiki).
+
+## This Repository Contents
+
+### Scripts
+
+- [Map](script-map) - fundamental class that represents the actual world
+- [MapMakeLocal](script-map-make-local) - move the map such that specified lat-lon coordinates are at unity world origin
+- [MapNavigation](script-map-navigation) - mouse controlled navigation of the map
+- [CameraCmdBufs](script-camera-cmd-bufs) - camera for precise rendering but without actual game objects
+- [CameraObjects](script-camera-objects) - camera that synchronizes game objects with the map
+- [ColliderProbe](script-collider-probe) - allows objects to physically interact with the map
+
+### Prefabs
+
+- [RenderPrefab](prefab-render) - prefab of an object instantiated by CameraObjects script
+- [ColliderPrefab](prefab-collider) - an object instantiated by ColliderProbe script
+
+### Scenes
+
+- [VtsNavigation](scene-vts-navigation) - example with CameraCmdBufs and MapNavigation scripts
+- [FreeFlight](scene-free-flight) - example with CameraObjects and MapMakeLocal scripts
+
+### Other Topics
+
+- [Rendering](concepts-rendering) - shaders and materials explanation
+- [Precision](concepts-precision) - an explanation of the issues caused by single floating point precision and how to solve them
+- [Atmosphere](concepts-atmosphere) - physically inspired atmosphere rendering with VTS
+
+## Other Related Repositories
+
+- [VTS Browser CPP](https://github.com/Melown/vts-browser-cpp) - the native VTS browser libraries
+- [Build Wrapper](https://github.com/Melown/vts-browser-cpp-build-wrapper) - a wrapper that embeds build scripts for all 3rd-party dependencies
+
+
