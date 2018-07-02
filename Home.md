@@ -10,21 +10,21 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 ### Scripts
 
 - [Map](script-map) - fundamental class that represents the actual world
-- [MapMakeLocal](script-map-make-local) - move the map such that specified lat-lon coordinates are at unity world origin
-- [MapNavigation](script-map-navigation) - mouse controlled navigation of the map
-- [CameraCmdBufs](script-camera-cmd-bufs) - camera for precise rendering but without actual game objects
-- [CameraObjects](script-camera-objects) - camera that synchronizes game objects with the map
-- [ColliderProbe](script-collider-probe) - allows objects to physically interact with the map
+- [Map Make Local](script-map-make-local) - move the map such that specified lat-lon coordinates are at unity world origin
+- [Map Navigation](script-map-navigation) - mouse controlled navigation of the map
+- [Camera Cmd Bufs](script-camera-cmd-bufs) - camera for precise rendering but without actual game objects
+- [Camera Objects](script-camera-objects) - camera that synchronizes game objects with the map
+- [Collider Probe](script-collider-probe) - allows objects to physically interact with the map
 
 ### Prefabs
 
-- [RenderPrefab](prefab-render) - prefab of an object instantiated by CameraObjects script
-- [ColliderPrefab](prefab-collider) - an object instantiated by ColliderProbe script
+- [Render Prefab](prefab-render) - prefab of an object instantiated by CameraObjects script
+- [Collider Prefab](prefab-collider) - an object instantiated by ColliderProbe script
 
 ### Scenes
 
-- [VtsNavigation](scene-vts-navigation) - example with CameraCmdBufs and MapNavigation scripts
-- [FreeFlight](scene-free-flight) - example with CameraObjects and MapMakeLocal scripts
+- [Vts Navigation](scene-vts-navigation) - example with CameraCmdBufs and MapNavigation scripts
+- [Free Flight](scene-free-flight) - example with CameraObjects and MapMakeLocal scripts
 
 ### Other Topics
 
