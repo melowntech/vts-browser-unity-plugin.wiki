@@ -7,6 +7,11 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 
 ## This Repository Contents
 
+### Example Scenes
+
+- [Navigation](scene-vts-navigation) - example with Camera Cmd Bufs and Map Navigation scripts
+- [Free Flight](scene-free-flight) - example with Camera Objects and Map Make Local scripts
+
 ### Scripts
 
 - [Map](script-map) - fundamental class that represents the actual world
@@ -18,13 +23,8 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 
 ### Prefabs
 
-- [Render Prefab](prefab-render) - prefab of an object instantiated by CameraObjects script
-- [Collider Prefab](prefab-collider) - an object instantiated by ColliderProbe script
-
-### Scenes
-
-- [Vts Navigation](scene-vts-navigation) - example with CameraCmdBufs and MapNavigation scripts
-- [Free Flight](scene-free-flight) - example with CameraObjects and MapMakeLocal scripts
+- [Render Prefab](prefab-render) - prefab of an object instantiated by Camera Objects script
+- [Collider Prefab](prefab-collider) - an object instantiated by Collider Probe script
 
 ### Other Topics
 
