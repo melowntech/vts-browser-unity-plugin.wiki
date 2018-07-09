@@ -8,14 +8,14 @@ Single precision has 7 decimal places of mantissa.
 The meshes VTS works with have triangles as small as few centimeters.
 But these triangles are as far as the Earth radius from the world origin.
 
-Putting this into numbers, two vertices are separated by 0.01 metres precision.
+Putting this into numbers, two vertices are separated by 0.01 metres.
 But their position is eg. 6378000 metres.
 Therefore their position differs at 9th decimal place.
 We are missing at least two decimal places of precision and therefore need to use double precision.
 
 ## ModelView Matrix
 
-Current (gaming) graphics cards do not support double precision, which means that we need to find some workarounds.
+Current (gaming) graphics cards do not support double precision, which means that we have to find some workarounds.
 
 The simplest trick here is that we do not need the same amount of precision everywhere.
 When you are looking at a 2 story house from a distance of 100 kilometers, you probably wont even distinguish the two floors.

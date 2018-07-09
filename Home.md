@@ -28,7 +28,7 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 
 ### Other Topics
 
-- [Rendering](concepts-rendering) - shaders and materials explanation
+- [Rendering](concepts-rendering) - cameras, materials and shaders in detail
 - [Precision](concepts-precision) - an explanation of the issues caused by single floating point precision and how to solve them
 - [Atmosphere](concepts-atmosphere) - physically inspired atmosphere rendering with VTS
 
