@@ -11,6 +11,7 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 
 - [Navigation](scene-vts-navigation) - example with Camera Cmd Bufs and Map Navigation scripts
 - [Free Flight](scene-free-flight) - example with Camera Objects and Map Make Local scripts
+- [Collisions](scene-collisions) - example with Collider Probe script
 
 ### Scripts
 
