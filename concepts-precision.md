@@ -20,7 +20,7 @@ Current (gaming) graphics cards do not support double precision, which means tha
 The simplest trick here is that we do not need the same amount of precision everywhere.
 When you are looking at a 2 story house from a distance of 100 kilometers, you probably wont even distinguish the two floors.
 When you look at the same house from distance of 10 meters, you will see even some flowers behind windows.
-The outcome is that we need the full precision at the position of the camera only.
+The outcome is that we need full precision at the position of the camera only.
 
 All VTS applications solve this by doing all necessary computations in double precision, and after the ModelView matrix is composed, it may be safely cast into single precision.
 Because MV matrix contains positions relative to the camera, the numbers are fairly small and no precision is lost.
@@ -29,17 +29,14 @@ This approach is leveraged in [Camera Cmd Bufs](script-camera-cmd-bufs), but it 
 
 ## Unity Transform
 
-Sometimes using the Command Buffers is infeasible and actual game objects for the meshes are needed.
+Sometimes using the Command Buffers is infeasible and actual game objects for the meshes are needed, eg. to cast shadows.
 This is where [Camera Objects](script-camera-objects) may be used.
 
-Unfortunately the game objects instantiated by the camera have their transformation stored in single precision.
+All game objects instantiated by the camera have their transformation stored in single precision.
 Therefore these objects must already be positioned in a local space close to the camera, otherwise some precision issues will appear.
-
 This can be easily done with [Map Make Local](script-map-make-local) script.
-But it will limit the playable area only to some surrounding area.
 
-To utilize the full potential of the VTS planetary scale data, you should employ some mechanism of continuously realigning the map with the player's position.
-This is, however, left to the application and is not part of this plugin.
+Unfortunately this will limit the playable area only to some surrounding area.
+To utilize the full potential of the VTS planetary scale data, you may use [Shifting Origin](concepts-shifting-origin).
 
-Finally, to use [Collider Probes](script-collider-probe), one needs to actually use this second approach with map moved into local space.
-
+Also note that to use physics engine (eg. for collisions) same limitations apply and the [Map Make Local](script-map-make-local) must be used too.

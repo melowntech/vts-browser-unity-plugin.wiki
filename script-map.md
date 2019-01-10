@@ -14,4 +14,4 @@ To actually see the map, you have to attach the [Camera Cmd Bufs](script-camera-
 
 Whenever a VTS script requires a reference to a Map, you should link it to the Empty object with this script attached.
 
-Finally, you usually need exactly one game object instance with this script in the whole scene.
+Finally, you usually need only one game object instance with this script in the whole scene.

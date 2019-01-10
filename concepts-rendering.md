@@ -13,26 +13,26 @@ This is as simple as attaching some VTS Camera component to multiple Unity camer
 #### Stereoscopic Rendering
 
 Use [Camera Objects](script-camera-objects).
-If you notice issues with missing objects at screen edges, make a dummy Camera that is offset backwards from the original camera.
-Then configure the dummy camera so that its frustum encompasses the original camera frustum with some added borders around.
+If you notice issues with missing objects at screen edges, try experimenting with cullingOffsetDistance camera option.
 
 ### VTS vs. Unity Control
 
-The Camera component has three properties, that can be set to Vts or Unity:
-- Transformation - the camera position and rotation are updated to correspond to the internal navigation camera in VTS map, or the transformation of the Game Object is used.
-- Near and Far - the distance to near and far clipping planes is computed by the VTS in such a way that it works well for the used position, or are set from the Camera component.
-  Note that the clipping planes are computed independently of the Game Objects that should be rendered. The VTS will only consider the map (terrain).
-- Fov - the field of view can be controlled by the VTS or by the Unity Camera component.
-
-Whenever you use the VTS setting, it will override the value in the Unity Camera component too.
-This is to make rendering of Unity Objects consistent with rendering of the map.
+The Camera component has some properties, that can be set to Vts or Unity:
+- Transformation
+  - VTS - the camera position and rotation are updated to correspond to the internal camera in VTS, which is controlled by [Navigation](script-navigation).
+  - Unity - internal VTS camera is updated to correspond to the unity transformation.
+- Near and Far
+  - VTS - the distance to near and far clipping planes is computed by VTS in such a way that it works well for the used position and the unity camera component is updated accordingly.
+  - Unity - internal VTS camera near and far are updated to correspond to the setting on the unity camera component.
+    Note that the clipping planes are computed independently of the Game Objects that should be rendered.
+	VTS will only consider the map (terrain) to compute the planes.
 
 ## Materials
 
 The [Camera Cmd Bufs](script-camera-cmd-bufs) has a field for material that will be used for the rendering.
 
-The [Camera Objects](script-camera-objects) will instantiate the configured [Render Prefab](prefab-render).
-To change the material used for the rendering, make your own prefab with it.
+The [Camera Objects](script-camera-objects) will instantiate the prefabs.
+It uses separate prefabs for opaque and semi-transparent objects.
 
 ### Shaders
 
@@ -43,9 +43,13 @@ The VTS has some additional requirements on the shader.
 - discarding fragments with the mask texture (uses internal or external uv, based on uniform value)
 - color with the texture (same uv as mask) and uniform
 
-The shader provided with this plugin is for unlit surfaces only.
-However, you may use it as an inspiration to write your own lit shader too.
+There are 3 types of shaders provided with the plugin.
+- Unlit - this is the most basic shader, it just renders the map without any light or shadow interactions.
+- Shadowed - this shader does no light calculations, but the color is dimmed by received shadows.
+- Surface - this is fully featured shader that allows for interaction with multiple lights with or without shadows.
 
-See [Atmosphere](concepts-atmosphere) topic for information about rendering VTS atmosphere.
+All of these shaders have two variants, one for opaque objects and one for semi-transparent objects.
+
+See [Atmosphere](concepts-atmosphere) for information about integrating VTS atmosphere.
 
 

@@ -3,8 +3,8 @@
 Attach this script to any game objects that should physically interact with the map.
 
 This script will, much like a camera, query the map object for meshes around this object.
-However, unlike camera, this script will retrieve meshes from a fixed lod (level of detail) up to some specified distance.
-These meshes will then be assigned to instantiated [Collider Prefab](prefab-collider)s.
+However, unlike camera, this script will retrieve meshes from a fixed lod (level of detail) and up to some specified distance.
+The camera will than instantiate specified prefab and assign it the meshes.
 The prefab should be configured such that the original game object may collide with them.
 
 Moreover, this script does not use frustum culling and will, therefore, acquire meshes in all directions.
