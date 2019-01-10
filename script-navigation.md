@@ -1,4 +1,4 @@
-# Map Navigation
+# Navigation
 
 Attach this script to an object with any VTS camera.
 

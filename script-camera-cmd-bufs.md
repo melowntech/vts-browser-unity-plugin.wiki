@@ -1,4 +1,4 @@
-# Camera With Command Buffers
+# Camera with Command Buffers
 
 Attach this script to a game object with regular Unity Camera component.
 
