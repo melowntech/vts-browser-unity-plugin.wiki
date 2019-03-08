@@ -22,10 +22,8 @@ The Camera component has some properties, that can be set to Vts or Unity:
   - VTS - the camera position and rotation are updated to correspond to the internal camera in VTS, which is controlled by [Navigation](script-navigation).
   - Unity - internal VTS camera is updated to correspond to the unity transformation.
 - Near and Far
-  - VTS - the distance to near and far clipping planes is computed by VTS in such a way that it works well for the used position and the unity camera component is updated accordingly.
+  - VTS - the distance to near and far clipping planes is computed by VTS in such a way that it works well for the used position and the unity camera component is updated accordingly. Note that the clipping planes are computed independently of the Game Objects that should be rendered. VTS will only consider the map (terrain) to compute the planes.
   - Unity - internal VTS camera near and far are updated to correspond to the setting on the unity camera component.
-    Note that the clipping planes are computed independently of the Game Objects that should be rendered.
-	VTS will only consider the map (terrain) to compute the planes.
 
 ## Materials
 
