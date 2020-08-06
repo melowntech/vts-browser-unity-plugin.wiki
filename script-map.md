@@ -4,10 +4,10 @@ Attach this script to an Empty.
 This game object now represents the center of the map (the planet).
 
 The Config Url field is url of the map configuration to be used.
-See the [read the docs](https://melown.readthedocs.io/) documentation about general VTS concepts.
+See the [read the docs](https://vts-geospatial.org/) documentation about general VTS concepts.
 
 The Create Config and Run Config are json-encoded options for the browser library.
-See [browser wiki](https://github.com/Melown/vts-browser-cpp/wiki) to learn more about the browser.
+See [browser wiki](https://github.com/melowntech/vts-browser-cpp/wiki) to learn more about the browser.
 
 On its own, this script will do nothing meaningful.
 To actually see the map, you have to attach the [Camera Cmd Bufs](script-camera-cmd-bufs) or [Camera Objects](script-camera-objects) to some unity camera object.

@@ -1,6 +1,6 @@
 # Precision
 
-## Floating Point Type
+## Floating point type
 
 See [Floating Point Standard on Wikipedia](https://en.wikipedia.org/wiki/IEEE_754).
 

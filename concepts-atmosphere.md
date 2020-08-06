@@ -9,7 +9,7 @@ Default Unity atmosphere works fairly well in the typical usage scenarios, but i
 VTS atmosphere is physically based.
 It computes actual optical transmittance through the air, considering different densities at different altitudes.
 
-The result is atmosphere that is believable when looked at from space as well as from the level of city streets, and anywhere in between.
+The result is atmosphere that is believable when looked at from space as well as from city streets, and anywhere in between.
 
 ### Shader
 

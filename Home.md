@@ -2,8 +2,8 @@
 
 ## VTS Documentation
 
-Documentation for the whole VTS can be found at [read the docs](https://melown.readthedocs.io/).
-Documentation for the native browser libraries is at [its wiki](https://github.com/Melown/vts-browser-cpp/wiki).
+Documentation for the whole VTS can be found at [read the docs](https://vts-geospatial.org/).
+Documentation for the native browser libraries is at [its wiki](https://github.com/melowntech/vts-browser-cpp/wiki).
 
 ## This Repository Contents
 
