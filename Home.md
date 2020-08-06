@@ -37,7 +37,7 @@ Documentation for the native browser libraries is at [its wiki](https://github.c
 
 ## Other Related Repositories
 
-- [VTS Browser CPP](https://github.com/Melown/vts-browser-cpp) - the native VTS browser libraries
-- [Build Wrapper](https://github.com/Melown/vts-browser-cpp-build-wrapper) - a wrapper that embeds build scripts for all 3rd-party dependencies
+- [VTS Browser CPP](https://github.com/melowntech/vts-browser-cpp) - the native VTS browser libraries
+- [Build Wrapper](https://github.com/melowntech/vts-browser-cpp-build-wrapper) - a wrapper that embeds build scripts for all 3rd-party dependencies
 
 
